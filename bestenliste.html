@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bestenliste - Slot Maschine</title>
+  <link rel="stylesheet" href="format.css">
+</head>
+<body>
+  <div class="menu">
+    <div class="status-bar">
+      <button id="esc">Menu</button>
+      <div>Bestenliste</div>
+    </div>
+
+    <table id="highscore-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Name</th>
+          <th>Punktzahl</th>
+        </tr>
+      </thead>
+      <tbody id="highscore-body">
+        
+      </tbody>
+    </table>
+
+    <p id="empty-message" style="display:none;">Noch keine Einträge. Spiel eine Runde und gewinne, um hier zu erscheinen!</p>
+
+  
+  </div>
+
+  <script src="highscore.js"></script>
+  <script src="bestenliste.js"></script>
+</body>
+</html>

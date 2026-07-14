@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slot Maschine</title>
+  <link rel="stylesheet" href="format.css">
+</head>
+<body>
+  <div class="slot-machine">
+    <div class="status-bar">
+      <button id="esc"> Menu</button>
+      <div>Guthaben: <span id="credits"></span></div>
+      <div>Einsatz: <span id="bet-display">10</span></div>
+    </div>
+
+    <div class="reels">
+      <div class="reel-window" id="reel0">7</div>
+      <div class="reel-window" id="reel1">7</div>
+      <div class="reel-window" id="reel2">7</div>
+    </div>
+
+    <p id="message">Viel Glück!</p>
+
+    <div class ="controls">
+      <span class="bet-label">Einsatz</span>
+    </div>
+    <div style="display:flex; gap:12px; width:100%;">
+    <div class="controls1">
+      <button id="bet-minus-10">-10</button>
+      <button id="bet-minus-100">-100</button>
+      <button id="bet-minus-1000">-1000</button>
+      <button id="bet-minus-/2">/ 2</button>
+      <button id="bet-minus-Min">Min</button>
+      <switch id="autospin-toggle">
+        <input type="checkbox" id="auto-max-einsatz">
+        <label for="auto-max-einsatz">1/10Einsatz</label>
+      </switch>
+    </div>
+    <div class="controls1">
+     <button id="bet-plus-10">+10</button>
+      <button id="bet-plus-100">+100</button>
+      <button id="bet-plus-1000">+1000</button>
+      <button id="bet-plus-x2">x2</button>
+      <button id="bet-plus-Max">Max</button>
+      <switch id="autospin-toggle">
+        <input type="checkbox" id="autospin">
+        <label for="autospin">Autospin</label>
+      </switch>
+    </div>
+    </div>
+    <div class="controls2">
+      <button id="spin-btn">Spin</button>
+  </div>
+
+  <script src="highscore.js"></script>
+  <script src="slots.js"></script>
+</body>
+</html>
